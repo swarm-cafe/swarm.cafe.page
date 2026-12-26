@@ -4,8 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>swarm.cafe</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #1b1226; }
+    canvas { display: block; width: 100vw; height: 100vh; image-rendering: pixelated; }
+  </style>
+  <script type="importmap">{ "imports": { "three": "./vendor/three.module.js" } }</script>
 </head>
 <body>
-  <h1>Hello, world from swarm.cafe!</h1>
-</body>
+<noscript><p style="color:#ffe8c2;font:20px monospace;padding:2em">Welcome to swarm.cafe. The café needs JavaScript. <a style="color:#ffc34d" href="https://github.com/swarm-cafe/swarm.cafe">GitHub</a></p></noscript>
+<script type="module" src="./main.js"></script></body>
 </html>
